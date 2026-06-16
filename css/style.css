@@ -1,0 +1,71 @@
+body {
+    color: saddlebrown;
+    background-color: antiquewhite;
+    text-align: left;
+}
+
+h2 {
+    color: #c49a3c;
+}
+
+section {
+    border: 2px rgb(243, 192, 127) solid;
+    margin: 30px;
+    padding: 15px;
+}
+
+header {
+    margin: -25px -25px 0 -25px;
+    background-color: rgb(135, 96, 45);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color:  navy;
+    margin: 20px;
+    font-weight: bolder;
+}
+
+a {
+    color: dimgrey;
+    text-decoration: solid;
+}
+
+nav {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(165, 117, 54);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 0px -25px -25px -25px;
+
+}
+
+img {
+    border: 3px solid saddlebrown;
+    width: 350px;
+    height: 550px;
+}
+
+#Fot {
+    color: aliceblue;
+}
+
+#SEB {
+    color: #E8C97A;
+}
+
+.Name {
+    color: #FFD700;
+}
+
+.card {
+    background-color: white;
+}
